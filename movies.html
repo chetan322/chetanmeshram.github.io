@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chetan Meshram | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2 class="logo">Chetan</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="home fade-in">
+    <h1>Hello, I'm <span>Chetan Meshram</span></h1>
+    <p>Electrical Engineering Student</p>
+    <button onclick="scrollToContact()">Contact Me</button>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about fade-in">
+    <h2>About Me</h2>
+    <p>
+      I am a B.Tech Electrical Engineering student currently in 7th semester.
+      I have worked on projects like Vertical Axis Wind Turbine and Wireless AC Load Control using Bluetooth.
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects fade-in">
+    <h2>My Projects</h2>
+
+    <div class="project-card">
+      <h3>Vertical Axis Wind Turbine</h3>
+      <p>Mega project focused on renewable energy generation.</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Wireless AC Load Control</h3>
+      <p>Bluetooth-based load control system.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact fade-in">
+    <h2>Contact Me</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Chetan Meshram | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
